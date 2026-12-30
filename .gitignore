@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+app/logs/
+.env
+.venv/
+.github/modernize/.runtime/
+logs/
+
+__pycache__/
+*.pyc
+logs/
+app/logs/
+.env
+.venv/
+.github/modernize/.runtime/
+Notebook/Notebook-Custom_chatgpt-open-source.ipynb
